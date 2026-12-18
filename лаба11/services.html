@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог - Прут Records</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="index.html">Прут Records</a>
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="about.html">Про нас</a>
+      <a href="services.html" class="active">Каталог</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Каталог</h1>
+
+    <h2>Наші послуги</h2>
+    <table>
+      <tr>
+        <th>Послуга</th>
+        <th>Ціна</th>
+      </tr>
+      <tr>
+        <td>Запис (1 година)</td>
+        <td>600 грн</td>
+      </tr>
+      <tr>
+        <td>Зведення треку</td>
+        <td>800 грн</td>
+      </tr>
+      <tr>
+        <td>Випуск вінілу</td>
+        <td>від 45000 грн</td>
+      </tr>
+    </table>
+
+    <h2>Музика</h2>
+    <div class="track">
+      <h3>Headlights</h3>
+      <p>Sematary</p>
+      <audio controls preload="none" src="./media/headlights.mp3"></audio>
+    </div>
+
+    <div class="track">
+      <h3>ДТП</h3>
+      <p>аб'єбобік</p>
+      <audio controls preload="none" src="./media/dtp.mp3"></audio>
+    </div>
+
+    <div class="track">
+      <h3>Bunny Suit</h3>
+      <p>Sematary, Ghost Mountain</p>
+      <audio controls preload="none" src="./media/bunny-suit.mp3"></audio>
+    </div>
+
+    <h2>Відео</h2>
+    <video controls poster="./images/video-poster.jpg" width="640">
+      <source src="./media/video.mp4" type="video/mp4">
+      Ваш браузер не підтримує відео.
+    </video>
+  </main>
+
+  <footer>
+    <p>Прут Records, Чернівці, 2026</p>
+  </footer>
+
+</body>
+</html>
